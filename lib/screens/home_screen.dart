@@ -94,7 +94,6 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
       body: Column(
         children: [
-          // Search Bar
           Container(
             margin: const EdgeInsets.all(16),
             decoration: BoxDecoration(
@@ -132,7 +131,6 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
             ),
           ),
-          // Type Filter Chips
           SizedBox(
             height: 50,
             child: ListView.builder(

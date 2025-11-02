@@ -122,94 +122,6 @@ class CartScreen extends StatelessWidget {
                 padding: const EdgeInsets.all(20),
                 child: Column(
                   children: [
-                    // Order Summary
-                    // Row(
-                    //   mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    //   children: [
-                    //     Text(
-                    //       'Subtotal',
-                    //       style: TextStyle(
-                    //         fontSize: 14,
-                    //         color: Colors.grey,
-                    //       ),
-                    //     ),
-                    //     Text(
-                    //       '\$${cartController.totalPrice.toStringAsFixed(2)}',
-                    //       style: const TextStyle(
-                    //         fontSize: 14,
-                    //         fontWeight: FontWeight.w600,
-                    //         color: Color(0xFF2C3E50),
-                    //       ),
-                    //     ),
-                    //   ],
-                    // ),
-                    // const SizedBox(height: 8),
-                    // Row(
-                    //   mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    //   children: [
-                    //     Text(
-                    //       'Shipping',
-                    //       style: TextStyle(
-                    //         fontSize: 14,
-                    //         color: Colors.grey,
-                    //       ),
-                    //     ),
-                    //     Text(
-                    //       '\$5.00',
-                    //       style: const TextStyle(
-                    //         fontSize: 14,
-                    //         fontWeight: FontWeight.w600,
-                    //         color: Color(0xFF2C3E50),
-                    //       ),
-                    //     ),
-                    //   ],
-                    // ),
-                    // const SizedBox(height: 8),
-                    // Row(
-                    //   mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    //   children: [
-                    //     Text(
-                    //       'Tax (10%)',
-                    //       style: TextStyle(
-                    //         fontSize: 14,
-                    //         color: Colors.grey,
-                    //       ),
-                    //     ),
-                    //     Text(
-                    //       '\$${(cartController.totalPrice * 0.1).toStringAsFixed(2)}',
-                    //       style: const TextStyle(
-                    //         fontSize: 14,
-                    //         fontWeight: FontWeight.w600,
-                    //         color: Color(0xFF2C3E50),
-                    //       ),
-                    //     ),
-                    //   ],
-                    // ),
-                    // const Divider(height: 24),
-                    // // Total
-                    // Row(
-                    //   mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    //   children: [
-                    //     const Text(
-                    //       'Total',
-                    //       style: TextStyle(
-                    //         fontSize: 18,
-                    //         fontWeight: FontWeight.bold,
-                    //         color: Color(0xFF2C3E50),
-                    //       ),
-                    //     ),
-                    //     Text(
-                    //       '\$${(cartController.totalPrice + 5.0 + (cartController.totalPrice * 0.1)).toStringAsFixed(2)}',
-                    //       style: const TextStyle(
-                    //         fontSize: 20,
-                    //         fontWeight: FontWeight.bold,
-                    //         color: Color(0xFF667EEA),
-                    //       ),
-                    //     ),
-                    //   ],
-                    // ),
-                    // const SizedBox(height: 16),
-                    // // Checkout Button
                     SizedBox(
                       width: double.infinity,
                       height: 56,
@@ -227,14 +139,12 @@ class CartScreen extends StatelessWidget {
                               //print('Could not launch $uri');
                               InAppWebView(
                                 initialUrlRequest: URLRequest(url: WebUri((u)),
-                                // more configs as needed
                               ));
                               // Navigator.push(context, MaterialPageRoute(
                               //   builder: (_) => WalmartCartWebView(cartUrl: uri.toString()),
                               // ));
 
                               //await launchUrl(Uri.parse("https://www.walmart.com/shoppingcart?"), mode: LaunchMode.externalApplication);
-                              // Optionally show user-friendly message
                             }
                           } catch (e) {
                           //  print('Error launching URL: $e');
@@ -268,7 +178,6 @@ class CartScreen extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 12),
-                    // Continue Shopping Button
                     SizedBox(
                       width: double.infinity,
                       height: 56,

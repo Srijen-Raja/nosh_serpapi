@@ -15,15 +15,10 @@ class CartController extends ChangeNotifier {
     return _cartItems.fold(0, (sum, item) => sum + item.quantity);
   }
 
-  double get totalPrice {
-    return _cartItems.fold(0.0, (sum, item) => sum + item.getTotalPrice());
-  }
 
   void addToCart(Ingredient ingredient) {
-    // Check if item already exists
     final existingIndex = _cartItems
         .indexWhere((item) => item.ingredient.id == ingredient.id);
-
     if (existingIndex >= 0) {
       // Increment quantity if item exists
       _cartItems[existingIndex].quantity++;
